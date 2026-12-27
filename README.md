@@ -20,11 +20,17 @@
 </table>
 <p align="center">
    ༚⠀࣭࣭۫ ⏝⠀⠀⏜⁔ིི۪۪ೄ· ♡🪽۪ ۫ ⁀⠀ྀ○݄
+<p align="center"table>
+  <tr>
+    <td><a href="https://wandererswifey.straw.page/"> Straw</a></td>
+    <td><a href="https://wandererswife.atabook.org/?page=1"> Ata</a></td>
+    <td><a href="https://www.wattpad.com/story/417207126-about-my-yumeship"> Read abt my yume</a></td>
+    <td><a href="https://open.spotify.com/playlist/5aRACuZt1kolPsSgVdxKFo"> Yume playlist</a></td>
+  </tr>
+</table> 
 <p align="center">
-   put what you want in this space 🪽 
-<p align="center">
-<table> <tr> <td> <img width="500" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> text </p> <p> text text text text text text </p> ໒꒱˚⁎⁺˳ </p>  text text text text  </td> </tr></table>
+<table> <tr> <td> <img width="500" alt="1000107734" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled662_20261227161504.webp" /> </td> <td> ᜊ( ᜊ ´ ˘) ੭♡ <h3> Haru , Adult , Sept 6th </p> <p> Voidsharing Soulbonded Riako Wanderer Yume. Voidsharing Durin Familal Yume. </p> ໒꒱˚⁎⁺˳ </p>  Mikyii, Chii, Seiji, Jay, Crystal/Isaac, Kuro, Crissy, Mei, Izu, Vix, and Irene <3  </td> </tr></table>
 <p align="center">
    ⊹ˑ ⁀➷ 𝑻𝒉𝒆 𝑩𝒆𝒂𝒖𝒕𝒚 𝒉𝒂𝒔 𝒘𝒊𝒏𝒈𝒔 𓆩 ♡ 𓆪
 <p align="center">
-<table> <tr> <td> <img width="500" alt="1000107735" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163329.webp" /> <p align="center"> text here </td> <td> </p> <img width="500" alt="1000107736" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163351.webp" /> <p align="center"> text here </p> </td> </tr></table>
+<table> <tr> <td> <img width="500" alt="1000107735" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163329.webp" /> <p align="center"> I'll love you until the day I die. </td> <td> </p> <img width="500" alt="1000107736" src="https://github.com/WanderersWife/test/blob/a2c11e485d47f6c9317298b04242169218babf5e/Untitled655_20261227163351.webp" /> <p align="center"> You saved my life, my love. </p> </td> </tr></table>
