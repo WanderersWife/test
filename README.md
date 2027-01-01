@@ -71,7 +71,7 @@
         <tr>
     <th>   <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/mei.webp" /> </td>  <p align="center"> Mei </th>
     <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/fae.webp" /> </td> <p align="center"> Fae </th>
-    <th>  <img width="100" alt="1000107725" src="" /> </td>  <p align="center"> Shion </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/c8372889f222b18d83ded6d501c19f974bf945d2/shion.webp" /> </td>  <p align="center"> Shion </th>
   </tr>
 </table>
 <p align="center">
