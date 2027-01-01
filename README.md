@@ -46,32 +46,32 @@
 <p align="center">
     <table>
   <tr>
-    <th colspan="3"> comfort yumes </th>
+    <th colspan="3"> My close friends/family! </th>
   </tr>
   <tr>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
+    <th>  image here  <p align="center"> Mikyii </th>
+    <th>  image here  <p align="center"> Izu </th>
+    <th>  image here  <p align="center"> Chii </th>
   </tr>
  <tr>
-    <th>   image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
+    <th>   image here  <p align="center"> Seiji </th>
+    <th>  image here  <p align="center"> Kuro </th>
+    <th>  image here  <p align="center"> Irene </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
+    <th>   image here  <p align="center"> Venus </th>
+    <th>  image here  <p align="center"> Crissy </th>
+    <th>  image here  <p align="center"> Isaac </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
+    <th>   image here  <p align="center"> Jay </th>
+    <th>  image here  <p align="center"> Lohen </th>
+    <th>  image here  <p align="center"> Kev </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
-    <th>  image here  <p align="center"> text here </th>
+    <th>   image here  <p align="center"> Mei </th>
+    <th>  image here  <p align="center"> Fae </th>
+    <th>  image here  <p align="center"> Shion </th>
   </tr>
 </table>
 <p align="center">
