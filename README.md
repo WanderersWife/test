@@ -49,29 +49,29 @@
     <th colspan="3"> My close friends/family! </th>
   </tr>
   <tr>
-    <th>  image here  <p align="center"> Mikyii </th>
-    <th>  image here  <p align="center"> Izu </th>
-    <th>  image here  <p align="center"> Chii </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/mikyii.webp" /> </td>  <p align="center"> Mikyii </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Izu.webp" /> </td>  <p align="center"> Izu </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Chii.webp" /> </td>  <p align="center"> Chii </th>
   </tr>
  <tr>
-    <th>   image here  <p align="center"> Seiji </th>
-    <th>  image here  <p align="center"> Kuro </th>
-    <th>  image here  <p align="center"> Irene </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Seiji.webp" /> </td> <p align="center"> Seiji </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Kuro.webp" /> </td>  <p align="center"> Kuro </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Irene.webp" /> </td>  <p align="center"> Irene </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> Venus </th>
-    <th>  image here  <p align="center"> Crissy </th>
-    <th>  image here  <p align="center"> Isaac </th>
+    <th>   <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/Venus.webp" /> </td>  <p align="center"> Venus </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/crissy.webp" /> </td>  <p align="center"> Crissy </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/isaac.webp" /> </td>  <p align="center"> Isaac </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> Jay </th>
-    <th>  image here  <p align="center"> Lohen </th>
-    <th>  image here  <p align="center"> Kev </th>
+    <th>   <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/jay.webp" /> </td>  <p align="center"> Jay </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/lohen.webp" /> </td>  <p align="center"> Lohen </th>
+    <th> <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/kev.webp" /> </td>  <p align="center"> Kev </th>
   </tr>
         <tr>
-    <th>   image here  <p align="center"> Mei </th>
-    <th>  image here  <p align="center"> Fae </th>
-    <th>  image here  <p align="center"> Shion </th>
+    <th>   <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/mei.webp" /> </td>  <p align="center"> Mei </th>
+    <th>  <img width="100" alt="1000107725" src="https://github.com/WanderersWife/test/blob/cd34d0364d8b299a4eb256cfede870644f630a65/fae.webp" /> </td> <p align="center"> Fae </th>
+    <th>  <img width="100" alt="1000107725" src="" /> </td>  <p align="center"> Shion </th>
   </tr>
 </table>
 <p align="center">
